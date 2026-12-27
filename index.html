@@ -1,91 +1,318 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Manoj Palla">
-    <title>Manoj Palla | Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <header class="nav-wrap">
-      <nav class="nav" aria-label="Main navigation">
-        <a class="brand" href="#top">MP</a>
-        <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
-        <div class="nav-links">
-          <a href="#work">Work</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-        </div>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b12" />
+  <meta
+    name="description"
+    content="Manoj Kumar Pallapu — AIML engineering student exploring AI security, Python, and C."
+  />
+  <title>Manoj Kumar Pallapu | AIML Student</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 
-    <main id="top">
-      <section class="hero">
-        <p class="eyebrow">Hello, I'm Manoj</p>
-        <h1>I build thoughtful digital experiences.</h1>
-        <p class="intro">A developer focused on creating useful, accessible, and polished products.</p>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+
+<body>
+  <canvas id="space-canvas" aria-hidden="true"></canvas>
+  <div class="page-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Manoj Kumar Pallapu, home">
+      <span class="brand-mark">M.</span>
+      <span>MANOJ KUMAR</span>
+    </a>
+
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="nav-cta" href="#contact">Let’s connect <span>↗</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">
+      ☰
+    </button>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> AIML STUDENT · CURIOUS BY NATURE</div>
+        <p class="overline">HELLO, I’M</p>
+        <h1>Manoj Kumar<br /><span>Pallapu</span><i class="period">.</i></h1>
+        <p class="hero-lede">Engineering student. <strong>Future AI builder.</strong></p>
+        <p class="hero-text">
+          I’m studying Artificial Intelligence and Machine Learning at RK College of Engineering.
+          I have working knowledge of C and Python, and I’m currently exploring AI security and
+          ways to improve awareness of risks to AI systems.
+        </p>
+
         <div class="hero-actions">
-          <a class="button primary" href="#work">View my work</a>
-          <a class="button" href="#contact">Get in touch</a>
+          <a class="button button-primary" href="#contact">Get in touch <span>↗</span></a>
+          <a class="button button-ghost" href="#about">Explore my portfolio <span>↓</span></a>
         </div>
-      </section>
 
-      <section class="section" id="work">
-        <div class="section-heading">
-          <p class="eyebrow">Selected work</p>
-          <h2>Projects</h2>
+        <div class="hero-meta">
+          <span><b>2029</b> GRADUATION</span>
+          <span class="meta-line"></span>
+          <span>RK COLLEGE OF ENGINEERING</span>
         </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-number">01</div>
-            <h3>Project One</h3>
-            <p>Replace this with a short description of a project you are proud of.</p>
-            <a href="#" aria-label="View Project One">View project <span aria-hidden="true">&rarr;</span></a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">02</div>
-            <h3>Project Two</h3>
-            <p>Replace this with a short description of a project you are proud of.</p>
-            <a href="#" aria-label="View Project Two">View project <span aria-hidden="true">&rarr;</span></a>
-          </article>
-          <article class="project-card">
-            <div class="project-number">03</div>
-            <h3>Project Three</h3>
-            <p>Replace this with a short description of a project you are proud of.</p>
-            <a href="#" aria-label="View Project Three">View project <span aria-hidden="true">&rarr;</span></a>
-          </article>
+      </div>
+
+      <div class="hero-visual reveal" role="group" aria-label="Profile photograph and 3D visual">
+        <div class="orbit"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="visual-glow"></div>
+
+        <div class="portrait-card">
+          <div class="portrait-top">
+            <span>PROFILE / AIML</span>
+            <span class="live-dot" aria-hidden="true"></span>
+          </div>
+          <img src="assets/manoj-pallapu.jpg" alt="Passport-style portrait of Manoj Kumar Pallapu" />
+          <div class="portrait-bottom">
+            <div>
+              <strong>MANOJ KUMAR PALLAPU</strong>
+              <small>ARTIFICIAL INTELLIGENCE &amp; ML</small>
+            </div>
+            <span class="portrait-arrow">↗</span>
+          </div>
         </div>
-      </section>
 
-      <section class="section about" id="about">
-        <div class="section-heading">
-          <p class="eyebrow">About</p>
-          <h2>Skills &amp; experience</h2>
+        <div class="float-tag tag-code"><span>⌘</span> C / PYTHON</div>
+        <div class="float-tag tag-ai"><span>✳</span> EXPLORING AI SECURITY</div>
+      </div>
+    </section>
+
+    <section class="container" id="about">
+      <div class="section-heading reveal">
+        <p class="overline">01 / ABOUT ME</p>
+        <h2>Learning with purpose.<br /><span>Growing through action.</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass-card reveal">
+          <span class="card-label">MY STORY</span>
+          <p>
+            I’m an engineering student in the Artificial Intelligence and Machine Learning branch
+            at RK College of Engineering, graduating in 2029. I have knowledge of C and Python
+            and continue to strengthen my programming and technical foundations.
+          </p>
+          <p>
+            I have participated in hackathons at different institutes, where I’ve had the
+            opportunity to learn, collaborate, and take on new challenges. I’m currently
+            researching AI security, with a focus on understanding risks and building awareness
+            about attacks on AI systems.
+          </p>
+          <div class="signature">Keep learning. Keep building. <span>✳</span></div>
+        </article>
+
+        <div class="about-facts reveal">
+          <div class="fact-card">
+            <span class="fact-number">2029</span>
+            <span class="fact-label">EXPECTED GRADUATION</span>
+          </div>
+          <div class="fact-card">
+            <span class="fact-number">2</span>
+            <span class="fact-label">PROGRAMMING LANGUAGES</span>
+          </div>
+          <div class="fact-card wide-fact">
+            <span class="fact-icon">✦</span>
+            <div>
+              <strong>AI Security Awareness</strong>
+              <small>Exploring how to help people understand security risks affecting AI.</small>
+            </div>
+          </div>
         </div>
-        <div class="about-grid">
-          <p>I enjoy turning ideas into simple, reliable products. I am especially interested in web development, design, and building tools that solve real problems.</p>
-          <ul class="skills" aria-label="Skills">
-            <li>Web Development</li>
-            <li>Frontend Development</li>
-            <li>Responsive Design</li>
-            <li>Problem Solving</li>
-          </ul>
+      </div>
+    </section>
+
+    <section class="container" id="skills">
+      <div class="section-heading reveal">
+        <p class="overline">02 / WHAT I’M LEARNING</p>
+        <h2>Skills in <span>progress.</span></h2>
+        <p class="section-subtitle">
+          Building on what I know while developing stronger foundations for the future.
+        </p>
+      </div>
+
+      <div class="skill-grid">
+        <article class="skill-card reveal">
+          <div class="skill-icon">⌘</div>
+          <span class="card-label">01 / PROGRAMMING</span>
+          <h3>C</h3>
+          <p>Working knowledge of C, with an ongoing focus on improving programming fundamentals.</p>
+          <div class="skill-foot"><span>DEVELOPING</span><span>↗</span></div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">⌘</div>
+          <span class="card-label">02 / PROGRAMMING</span>
+          <h3>Python</h3>
+          <p>Working knowledge of Python and an interest in using it for AI and machine learning.</p>
+          <div class="skill-foot"><span>DEVELOPING</span><span>↗</span></div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">✳</div>
+          <span class="card-label">03 / AREA OF INTEREST</span>
+          <h3>AI &amp; Machine Learning</h3>
+          <p>Studying AIML and exploring how intelligent systems are built and used.</p>
+          <div class="skill-foot"><span>LEARNING</span><span>↗</span></div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">◈</div>
+          <span class="card-label">04 / RESEARCH</span>
+          <h3>AI Security</h3>
+          <p>Researching AI security risks and ways to improve awareness of attacks on AI systems.</p>
+          <div class="skill-foot"><span>EXPLORING</span><span>↗</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="journey">
+      <div class="section-heading reveal">
+        <p class="overline">03 / MY JOURNEY</p>
+        <h2>Every step is<br /><span>part of the progress.</span></h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-pin"></div>
+          <div class="timeline-date">NOW</div>
+          <div class="timeline-content">
+            <span class="card-label">RESEARCH INTEREST</span>
+            <h3>Exploring AI Security</h3>
+            <p>
+              Researching security risks to AI and how awareness can help people better
+              understand the topic.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-pin"></div>
+          <div class="timeline-date">ONGOING</div>
+          <div class="timeline-content">
+            <span class="card-label">EDUCATION</span>
+            <h3>B.Tech — Artificial Intelligence &amp; Machine Learning</h3>
+            <p>RK College of Engineering · Expected graduation: 2029</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-pin"></div>
+          <div class="timeline-date">PARTICIPANT</div>
+          <div class="timeline-content">
+            <span class="card-label">HACKATHONS</span>
+            <h3>Learning through challenges</h3>
+            <p>
+              Participated in hackathons at different institutes to learn, collaborate,
+              and explore problem-solving.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-pin"></div>
+          <div class="timeline-date">INTERMEDIATE</div>
+          <div class="timeline-content">
+            <span class="card-label">EDUCATION</span>
+            <h3>Intermediate — 73%</h3>
+            <p>Completed intermediate studies.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-pin"></div>
+          <div class="timeline-date">10TH STANDARD</div>
+          <div class="timeline-content">
+            <span class="card-label">EDUCATION</span>
+            <h3>10th Standard — 88%</h3>
+            <p>Completed secondary school education.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="section-heading reveal">
+        <p class="overline">04 / HOW I WORK</p>
+        <h2>Good work starts<br />with <span>good habits.</span></h2>
+      </div>
+
+      <div class="values-grid">
+        <article class="value-card reveal">
+          <span>01</span>
+          <h3>Hardworking</h3>
+          <p>I put in consistent effort and stay committed to completing my work.</p>
+        </article>
+        <article class="value-card reveal">
+          <span>02</span>
+          <h3>Teamwork</h3>
+          <p>I enjoy working with others and believe good teamwork makes work smarter and faster.</p>
+        </article>
+        <article class="value-card reveal">
+          <span>03</span>
+          <h3>Communication</h3>
+          <p>I value clear communication and sharing ideas respectfully.</p>
+        </article>
+        <article class="value-card reveal">
+          <span>04</span>
+          <h3>Punctuality</h3>
+          <p>I respect time, responsibilities, and commitments.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="contact">
+      <div class="contact-panel reveal">
+        <p class="overline">05 / LET’S CONNECT</p>
+        <h2>Let’s learn<br /><span>and build together.</span></h2>
+        <p class="contact-copy">
+          I’m interested in learning opportunities, teamwork, hackathons, and conversations
+          about AI, machine learning, and AI security awareness.
+        </p>
+
+        <a class="button button-primary" href="mailto:pallapumanoj207@gmail.com">
+          Email me <span>↗</span>
+        </a>
+
+        <div class="contact-details">
+          <a href="mailto:pallapumanoj207@gmail.com">pallapumanoj207@gmail.com</a>
+          <a href="tel:+918978016426">+91 8978016426</a>
+          <a href="https://github.com/pallapumanoj207-lgtm" target="_blank" rel="noopener noreferrer">
+            GitHub profile ↗
+          </a>
         </div>
-      </section>
+      </div>
+    </section>
+  </main>
 
-      <section class="section contact" id="contact">
-        <p class="eyebrow">Contact</p>
-        <h2>Have a project in mind?</h2>
-        <a class="contact-link" href="mailto:hello@example.com">hello@example.com</a>
-      </section>
-    </main>
+  <footer class="container footer">
+    <a class="brand" href="#home">
+      <span class="brand-mark">M.</span>
+      <span>MANOJ KUMAR PALLAPU</span>
+    </a>
+    <span>BUILT WITH CURIOSITY · <span id="year"></span></span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
 
-    <footer>
-      <p>&copy; <span id="year"></span> Manoj Palla</p>
-      <a href="https://github.com/pallapumanoj207-lgtm" target="_blank" rel="noreferrer">GitHub</a>
-    </footer>
-
-    <script src="script.js"></script>
-  </body>
+  <!-- Three.js creates the animated 3D background. Internet access is needed for this CDN script. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
 </html>
